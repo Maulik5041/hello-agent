@@ -1,0 +1,8 @@
+langchain
+langchain-openai==1.2.2
+langchain-experimental==0.4.2
+openai
+pandas==3.0.3
+python-dotenv==1.2.2
+streamlit
+tabulate
